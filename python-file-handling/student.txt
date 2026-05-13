@@ -1,0 +1,4 @@
+Name: Shafiq
+Course: Python
+City: Chennai
+Status: Learning AI
